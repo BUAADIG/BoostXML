@@ -1,0 +1,27 @@
+name: BoostXML
+pretrain_name: AttentionXML
+
+model:
+  hidden_size: 256
+  layers_num: 1
+  models_num: 30
+  boost_rate: 1.0
+  linear_size: [24]
+  dropout: 0.5
+  emb_trainable: False
+
+train:
+  batch_size: 20
+  nb_epoch: 30
+  swa_warmup: 10
+
+valid:
+  batch_size: 40
+
+predict:
+  batch_size: 40
+
+path: models
+pretrain_path: ../attentionxml/models
+
+device_id: 0
